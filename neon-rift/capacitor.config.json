@@ -1,0 +1,9 @@
+{
+  "appId": "com.neonrift.game",
+  "appName": "Neon Rift",
+  "webDir": "www",
+  "backgroundColor": "#05010f",
+  "android": {
+    "backgroundColor": "#05010f"
+  }
+}

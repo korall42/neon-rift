@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Neon Rift</string>
+    <string name="title_activity_main">Neon Rift</string>
+    <string name="package_name">com.neonrift.game</string>
+    <string name="custom_url_scheme">com.neonrift.game</string>
+</resources>
